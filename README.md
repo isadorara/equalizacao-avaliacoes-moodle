@@ -37,55 +37,7 @@ O balanceador resolveu o problema. Com os mesmos 800 respondentes e o mesmo banc
 
 ## Arquitetura
 
-```mermaid
-flowchart LR
-    OP(["Pesquisador"])
-
-    subgraph SIM["Simulação de respondentes"]
-        S["simular_respondentes.py"]
-    end
-
-    subgraph BAL["Serviço de balanceamento"]
-        B["balanceador_quiz.py<br/>polling a cada 0,1 s"]
-        CAL["Calibração empírica<br/>(Rasch)"]
-        SEL["Seleção balanceada<br/>(sorteio ponderado + Hill Climbing)"]
-        B --> CAL
-        B --> SEL
-    end
-
-    subgraph MOODLE["Infraestrutura (Docker)"]
-        WS["Moodle<br/>web services REST"]
-        DB[("MariaDB")]
-        WS --- DB
-    end
-
-    subgraph ENT["Entradas"]
-        BQ["banco_questoes.csv<br/>respondentes.csv"]
-    end
-
-    subgraph ANA["Análise e figuras"]
-        X["extrair_dados.py"]
-        G["gerar_graficos.py"]
-        CCI["curva_cci.py"]
-    end
-
-    OP -->|"executa o cenário"| S
-    OP -->|"executa o balanceador"| B
-
-    BQ -->|"itens e proficiências θ"| S
-    S -->|"abre e envia tentativas"| WS
-    S -->|"mapeia slot → questionid"| DB
-    S -->|"registra respostas"| R["respostas_simuladas.csv"]
-
-    B -->|"lê histórico, sonda tentativas<br/>e reescreve questões"| DB
-    B -->|"grava dificuldades"| J["calibracao_questoes.json"]
-
-    R --> X
-    X --> T["analise_tentativas.csv<br/>analise_questoes.csv"]
-    T --> G
-    G --> F["Figuras PNG/PDF"]
-    CCI --> F2["fig_cci.pdf"]
-```
+[![Architecture diagram of isadorara/equalizacao-avaliacoes-moodle](https://gitdiagram.com/isadorara/equalizacao-avaliacoes-moodle/diagram.png)](https://gitdiagram.com/isadorara/equalizacao-avaliacoes-moodle?utm_source=readme&utm_medium=picture)
 
 O simulador e o balanceador **não se comunicam diretamente**: o simulador abre uma tentativa pela API REST, o balanceador a detecta no banco por *polling* e substitui as questões sorteadas antes de o respondente simulado responder. Essa arquitetura foi escolhida para validar o método sem alterar o Moodle, e a monografia discute por que ela não é recomendada em produção (condições de corrida).
 
