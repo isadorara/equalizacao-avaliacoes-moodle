@@ -1,0 +1,374 @@
+{
+  "46": {
+    "acertos": 51,
+    "total": 100,
+    "taxa_acerto": 0.51,
+    "b": -0.039221
+  },
+  "47": {
+    "acertos": 31,
+    "total": 100,
+    "taxa_acerto": 0.31,
+    "b": 0.782759
+  },
+  "48": {
+    "acertos": 62,
+    "total": 102,
+    "taxa_acerto": 0.6078,
+    "b": -0.429563
+  },
+  "49": {
+    "acertos": 48,
+    "total": 101,
+    "taxa_acerto": 0.4752,
+    "b": 0.097164
+  },
+  "50": {
+    "acertos": 53,
+    "total": 104,
+    "taxa_acerto": 0.5096,
+    "b": -0.03774
+  },
+  "51": {
+    "acertos": 59,
+    "total": 100,
+    "taxa_acerto": 0.59,
+    "b": -0.356675
+  },
+  "52": {
+    "acertos": 66,
+    "total": 101,
+    "taxa_acerto": 0.6535,
+    "b": -0.621174
+  },
+  "53": {
+    "acertos": 31,
+    "total": 101,
+    "taxa_acerto": 0.3069,
+    "b": 0.796944
+  },
+  "54": {
+    "acertos": 46,
+    "total": 101,
+    "taxa_acerto": 0.4554,
+    "b": 0.175204
+  },
+  "55": {
+    "acertos": 41,
+    "total": 102,
+    "taxa_acerto": 0.402,
+    "b": 0.389465
+  },
+  "56": {
+    "acertos": 28,
+    "total": 102,
+    "taxa_acerto": 0.2745,
+    "b": 0.950192
+  },
+  "57": {
+    "acertos": 47,
+    "total": 102,
+    "taxa_acerto": 0.4608,
+    "b": 0.154151
+  },
+  "58": {
+    "acertos": 34,
+    "total": 102,
+    "taxa_acerto": 0.3333,
+    "b": 0.678758
+  },
+  "59": {
+    "acertos": 48,
+    "total": 101,
+    "taxa_acerto": 0.4752,
+    "b": 0.097164
+  },
+  "60": {
+    "acertos": 34,
+    "total": 101,
+    "taxa_acerto": 0.3366,
+    "b": 0.66416
+  },
+  "61": {
+    "acertos": 61,
+    "total": 101,
+    "taxa_acerto": 0.604,
+    "b": -0.413562
+  },
+  "62": {
+    "acertos": 44,
+    "total": 99,
+    "taxa_acerto": 0.4444,
+    "b": 0.218689
+  },
+  "63": {
+    "acertos": 52,
+    "total": 101,
+    "taxa_acerto": 0.5149,
+    "b": -0.058269
+  },
+  "64": {
+    "acertos": 26,
+    "total": 102,
+    "taxa_acerto": 0.2549,
+    "b": 1.047969
+  },
+  "65": {
+    "acertos": 45,
+    "total": 102,
+    "taxa_acerto": 0.4412,
+    "b": 0.231802
+  },
+  "66": {
+    "acertos": 36,
+    "total": 102,
+    "taxa_acerto": 0.3529,
+    "b": 0.593775
+  },
+  "67": {
+    "acertos": 57,
+    "total": 103,
+    "taxa_acerto": 0.5534,
+    "b": -0.210295
+  },
+  "68": {
+    "acertos": 31,
+    "total": 101,
+    "taxa_acerto": 0.3069,
+    "b": 0.796944
+  },
+  "69": {
+    "acertos": 35,
+    "total": 101,
+    "taxa_acerto": 0.3465,
+    "b": 0.621174
+  },
+  "70": {
+    "acertos": 49,
+    "total": 101,
+    "taxa_acerto": 0.4851,
+    "b": 0.058269
+  },
+  "71": {
+    "acertos": 31,
+    "total": 100,
+    "taxa_acerto": 0.31,
+    "b": 0.782759
+  },
+  "72": {
+    "acertos": 38,
+    "total": 101,
+    "taxa_acerto": 0.3762,
+    "b": 0.495321
+  },
+  "73": {
+    "acertos": 44,
+    "total": 101,
+    "taxa_acerto": 0.4356,
+    "b": 0.253781
+  },
+  "74": {
+    "acertos": 36,
+    "total": 100,
+    "taxa_acerto": 0.36,
+    "b": 0.563469
+  },
+  "75": {
+    "acertos": 47,
+    "total": 102,
+    "taxa_acerto": 0.4608,
+    "b": 0.154151
+  },
+  "76": {
+    "acertos": 55,
+    "total": 101,
+    "taxa_acerto": 0.5446,
+    "b": -0.175204
+  },
+  "77": {
+    "acertos": 50,
+    "total": 102,
+    "taxa_acerto": 0.4902,
+    "b": 0.038466
+  },
+  "78": {
+    "acertos": 135,
+    "total": 164,
+    "taxa_acerto": 0.8232,
+    "b": -1.511458
+  },
+  "79": {
+    "acertos": 115,
+    "total": 161,
+    "taxa_acerto": 0.7143,
+    "b": -0.903443
+  },
+  "80": {
+    "acertos": 133,
+    "total": 163,
+    "taxa_acerto": 0.816,
+    "b": -1.463853
+  },
+  "81": {
+    "acertos": 84,
+    "total": 161,
+    "taxa_acerto": 0.5217,
+    "b": -0.085942
+  },
+  "82": {
+    "acertos": 71,
+    "total": 161,
+    "taxa_acerto": 0.441,
+    "b": 0.234193
+  },
+  "83": {
+    "acertos": 67,
+    "total": 161,
+    "taxa_acerto": 0.4161,
+    "b": 0.334369
+  },
+  "84": {
+    "acertos": 73,
+    "total": 163,
+    "taxa_acerto": 0.4479,
+    "b": 0.206794
+  },
+  "85": {
+    "acertos": 77,
+    "total": 161,
+    "taxa_acerto": 0.4783,
+    "b": 0.085942
+  },
+  "86": {
+    "acertos": 110,
+    "total": 163,
+    "taxa_acerto": 0.6748,
+    "b": -0.720546
+  },
+  "87": {
+    "acertos": 40,
+    "total": 162,
+    "taxa_acerto": 0.2469,
+    "b": 1.098612
+  },
+  "88": {
+    "acertos": 140,
+    "total": 163,
+    "taxa_acerto": 0.8589,
+    "b": -1.770706
+  },
+  "89": {
+    "acertos": 142,
+    "total": 162,
+    "taxa_acerto": 0.8765,
+    "b": -1.918322
+  },
+  "90": {
+    "acertos": 94,
+    "total": 162,
+    "taxa_acerto": 0.5802,
+    "b": -0.31977
+  },
+  "91": {
+    "acertos": 101,
+    "total": 162,
+    "taxa_acerto": 0.6235,
+    "b": -0.497838
+  },
+  "92": {
+    "acertos": 91,
+    "total": 161,
+    "taxa_acerto": 0.5652,
+    "b": -0.259109
+  },
+  "93": {
+    "acertos": 58,
+    "total": 162,
+    "taxa_acerto": 0.358,
+    "b": 0.576423
+  },
+  "94": {
+    "acertos": 83,
+    "total": 162,
+    "taxa_acerto": 0.5123,
+    "b": -0.04879
+  },
+  "95": {
+    "acertos": 40,
+    "total": 162,
+    "taxa_acerto": 0.2469,
+    "b": 1.098612
+  },
+  "96": {
+    "acertos": 75,
+    "total": 162,
+    "taxa_acerto": 0.463,
+    "b": 0.146603
+  },
+  "97": {
+    "acertos": 32,
+    "total": 162,
+    "taxa_acerto": 0.1975,
+    "b": 1.37869
+  },
+  "98": {
+    "acertos": 132,
+    "total": 162,
+    "taxa_acerto": 0.8148,
+    "b": -1.456362
+  },
+  "99": {
+    "acertos": 134,
+    "total": 160,
+    "taxa_acerto": 0.8375,
+    "b": -1.609438
+  },
+  "100": {
+    "acertos": 129,
+    "total": 161,
+    "taxa_acerto": 0.8012,
+    "b": -1.371027
+  },
+  "101": {
+    "acertos": 125,
+    "total": 161,
+    "taxa_acerto": 0.7764,
+    "b": -1.225364
+  },
+  "102": {
+    "acertos": 101,
+    "total": 162,
+    "taxa_acerto": 0.6235,
+    "b": -0.497838
+  },
+  "103": {
+    "acertos": 115,
+    "total": 162,
+    "taxa_acerto": 0.7099,
+    "b": -0.882389
+  },
+  "104": {
+    "acertos": 110,
+    "total": 162,
+    "taxa_acerto": 0.679,
+    "b": -0.739238
+  },
+  "105": {
+    "acertos": 74,
+    "total": 163,
+    "taxa_acerto": 0.454,
+    "b": 0.182322
+  },
+  "106": {
+    "acertos": 55,
+    "total": 163,
+    "taxa_acerto": 0.3374,
+    "b": 0.665996
+  },
+  "107": {
+    "acertos": 53,
+    "total": 164,
+    "taxa_acerto": 0.3232,
+    "b": 0.729515
+  }
+}

@@ -1,0 +1,63 @@
+﻿id_questão;tópico;id_moodle;percentual_acerto;b_verdadeiro;a_fixa;alternativa_correta
+Q001;Enade;46;50,5;-0.02;1;E
+Q002;Enade;47;26,7;1.01;1;C
+Q003;Enade;48;58,3;-0.34;1;B
+Q004;Enade;49;39,4;0.43;1;B
+Q005;Enade;50;50,4;-0.02;1;A
+Q006;Enade;51;63,3;-0.55;1;A
+Q007;Enade;52;67,6;-0.74;1;C
+Q008;Enade;53;22,5;1.24;1;D
+Q009;Enade;54;41,2;0.36;1;E
+Q010;Enade;55;35,8;0.58;1;B
+Q011;Enade;56;28,4;0.92;1;D
+Q012;Enade;57;52,1;-0.08;1;B
+Q013;Enade;58;33,1;0.70;1;E
+Q014;Enade;59;44,5;0.22;1;C
+Q015;Enade;60;38;0.49;1;C
+Q016;Enade;61;61,2;-0.46;1;B
+Q017;Enade;62;29,5;0.87;1;C
+Q018;Enade;63;48,2;0.07;1;E
+Q019;Enade;64;24,1;1.15;1;D
+Q020;Enade;65;55,3;-0.21;1;A
+Q021;Enade;66;31,8;0.76;1;E
+Q022;Enade;67;64,5;-0.60;1;C
+Q023;Enade;68;42,9;0.29;1;E
+Q024;Enade;69;36,7;0.55;1;B
+Q025;Enade;70;51;-0.04;1;A
+Q026;Enade;71;35,3;0.61;1;D
+Q027;Enade;72;27,8;0.95;1;B
+Q028;Enade;73;46,2;0.15;1;E
+Q029;Enade;74;32,5;0.73;1;E
+Q030;Enade;75;39,8;0.41;1;A
+Q031;Enade;76;53,5;-0.14;1;C
+Q032;Enade;77;41,8;0.33;1;D
+Q033;Algoritmos;78;79,3;-1.6;1;B
+Q034;Algoritmos;79;73,1;-1.2;1;C
+Q035;Algoritmos;80;82;-1.8;1;D
+Q036;Algoritmos;81;56,2;-0.3;1;D
+Q037;Algoritmos;82;47,9;0.1;1;C
+Q038;Algoritmos;83;41,8;0.4;1;D
+Q039;Algoritmos;84;52,1;-0.1;1;B
+Q040;Algoritmos;85;43,8;0.3;1;C
+Q041;Algoritmos;86;69,7;-1.0;1;B
+Q042;Algoritmos;87;25,2;1.3;1;C
+Q043;Redes;98;77,9;-1.5;1;C
+Q044;Redes;99;80,7;-1.7;1;D
+Q045;Redes;100;83,3;-1.9;1;B
+Q046;Redes;101;71,4;-1.1;1;D
+Q047;Redes;102;58,2;-0.4;1;C
+Q048;Redes;103;74,8;-1.3;1;B
+Q049;Redes;104;69,7;-1.0;1;E
+Q050;Redes;105;45,9;0.2;1;C
+Q051;Redes;106;39,8;0.5;1;C
+Q052;Redes;107;28,6;1.1;1;B
+Q053;Banco de Dados;88;82;-1.8;1;B
+Q054;Banco de Dados;89;85,6;-2.1;1;D
+Q055;Banco de Dados;90;60,2;-0.5;1;B
+Q056;Banco de Dados;91;67,9;-0.9;1;D
+Q057;Banco de Dados;92;54,1;-0.2;1;C
+Q058;Banco de Dados;93;41,8;0.4;1;C
+Q059;Banco de Dados;94;50;0.0;1;D
+Q060;Banco de Dados;95;23,7;1.4;1;B
+Q061;Banco de Dados;96;45,9;0.2;1;D
+Q062;Banco de Dados;97;20,7;1.6;1;C
